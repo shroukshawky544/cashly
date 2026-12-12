@@ -1,4 +1,3 @@
-app.py
 import streamlit as st
 import yfinance as yf
 import pandas as pd
@@ -8,7 +7,7 @@ st.set_page_config(page_title="Cashly - Smart Cash Intelligence", page_icon="�
 st.title("💸 Cashly")
 st.caption("Smart Cash Intelligence | Global Company Cash Budget Generator")
 st.markdown("---")
-company = st.text_input("🔍 اكتبي اسم أي شركة مقيدة في البورصة", "Apple")
+company = st.text_input("🔍 اكتب اسم أي شركة مقيدة في البورصة", "Apple")
 if st.button("✨ Generate Cashly Report"):
     with st.spinner(f"Cashly بتحلل {company}..."):
         try:
