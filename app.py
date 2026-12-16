@@ -46,7 +46,7 @@ st.title("💸 Cashly")
 st.caption("Smart Cash Intelligence | Global Company Cash Budget Generator")
 st.markdown("---")
 
-company = st.text_input("🔍 اكتب اسم أي شركة مقيدة في البورصة", ")
+company = st.text_input("🔍 اكتب اسم أي شركة مقيدة في البورصة")
 if st.button("✨ Generate Cashly Report"):
     with st.spinner(f"Cashly بتحلل {company}..."):
         try:
