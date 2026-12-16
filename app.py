@@ -40,7 +40,6 @@ st.markdown("""
     }
 </style>
 """, unsafe_allow_html=True)
-)
 
 st.title("💸 Cashly")
 st.caption("Smart Cash Intelligence | Global Company Cash Budget Generator")
