@@ -6,7 +6,7 @@ import plotly.express as px
 st.set_page_config(
     page_title="Cashly - Smart Cash Intelligence",
     page_icon="💸",
-    layout="wide"
+    layout="wide")
     # --- تكبير الخط جوا الابليكشن كله ---
 st.markdown("""
 <style>
